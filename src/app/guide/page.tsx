@@ -1,6 +1,5 @@
 'use client';
 
-import Link from 'next/link';
 import { motion } from 'framer-motion';
 import { Button } from '@/components/ui/button';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
@@ -321,15 +320,6 @@ const climateData = [
   }
 ];
 
-const apiEndpoints = [
-  '/api/climate/thermal-comfort/{region_code}',
-  '/api/climate/vulnerable-population/{region_code}',
-  '/api/climate/flood-risk/{region_code}',
-  '/api/climate/ecosystem-services/{region_code}',
-  '/api/climate/solar-energy/{region_code}',
-  '/api/climate/biotope/{region_code}',
-  '/api/climate/greenhouse-gas/{region_code}',
-];
 
 export default function GuidePage() {
   return (
